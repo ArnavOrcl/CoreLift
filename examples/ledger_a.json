@@ -1,0 +1,12 @@
+{
+  "source_system": "demo-ledger-a",
+  "table": "legacy_ledger",
+  "transaction_id": "txn_ref",
+  "account_id": "acct_no",
+  "amount": "txn_amt",
+  "currency": "ccy",
+  "amount_unit": "minor",
+  "currency_decimals": { "INR": 2 },
+  "direction": "dr_cr",
+  "direction_signs": { "CR": 1, "DR": -1 }
+}

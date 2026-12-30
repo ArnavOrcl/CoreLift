@@ -1,0 +1,10 @@
+{
+  "source_system": "demo-ledger-b",
+  "table": "posting export",
+  "transaction_id": "reference",
+  "account_id": "account",
+  "amount": "signed_value",
+  "currency": "currency_code",
+  "amount_unit": "major",
+  "currency_decimals": { "INR": 2, "JPY": 0 }
+}
